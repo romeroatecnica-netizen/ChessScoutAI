@@ -484,16 +484,16 @@ export default function App() {
           onSparringOutcome={handleSparringOutcome}
         />
 
-        {/* Media.net Ad Slot #1 (Between Training Arena and Editorial SEO) */}
+        {/* Contextual Affiliate Product Showcase (Directly Post-Trainer) */}
+        <AffiliateResourcesSection t={t} />
+
+        {/* Media.net Ad Slot #1 (Between Affiliate Showcase and Editorial SEO) */}
         <MediaNetAdSlot
           slotId="medianet-leaderboard-mid"
           variant="leaderboard"
           adLabel={t.monetization.adLabel}
           slotNote={t.monetization.adLeaderboardNote}
         />
-
-        {/* Contextual Affiliate Chess Resources */}
-        <AffiliateResourcesSection t={t} />
 
         {/* Rich Multilingual Editorial Guide & Interactive FAQ */}
         <EditorialSeoSection t={t} />

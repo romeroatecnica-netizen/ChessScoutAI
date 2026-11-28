@@ -1,3 +1,4 @@
+import type {AffiliateProductImageKey} from '../config/affiliate';
 import type {LanguageCode, LanguageMeta} from '../types/chess';
 
 export const SUPPORTED_LANGUAGES: LanguageMeta[] = [
@@ -198,7 +199,9 @@ export interface TranslationBundle {
     resourcesTitle: string;
     resourcesSubtitle: string;
     affiliateDisclosure: string;
+    approxPriceLabel: string;
     resourceItems: Array<{
+      imageKey: AffiliateProductImageKey;
       category: string;
       title: string;
       description: string;
